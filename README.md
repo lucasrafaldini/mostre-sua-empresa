@@ -362,6 +362,7 @@ Diretórios globais e plataformas ativas de lançamento em inglês.
 * <a href="https://apprater.net/add/" target="_blank" rel="noopener noreferrer"><strong>App Rater</strong></a>
 * <a href="https://theresanaiforthat.com/" target="_blank" rel="noopener noreferrer"><strong>Theres An AI For That</strong></a> - O maior agregador e diretório mundial de aplicativos e ferramentas de inteligência artificial.
 * <a href="https://www.apppicker.com/" target="_blank" rel="noopener noreferrer"><strong>appPicker</strong></a>
+* <a href="https://toolindex.net/" target="_blank" rel="noopener noreferrer"><strong>Tool Index</strong></a> - Diretório com curadoria de ferramentas de IA, SaaS e software para desenvolvedores.
 * <a href="https://www.toolify.ai/" target="_blank" rel="noopener noreferrer"><strong>Toolify</strong></a> - Diretório global de ferramentas de software e soluções com inteligência artificial.
 * <a href="https://dang.ai/" target="_blank" rel="noopener noreferrer"><strong>Dang.ai</strong></a> - Diretório para exibição e promoção de ferramentas tecnológicas e novos softwares.
 * <a href="https://www.futurepedia.io/" target="_blank" rel="noopener noreferrer"><strong>Futurepedia</strong></a> - Diretório de referência mundial para descoberta e listagem de novos aplicativos inteligentes.
