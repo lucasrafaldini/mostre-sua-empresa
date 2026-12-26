@@ -372,6 +372,7 @@ Diretórios globais e plataformas ativas de lançamento em inglês.
 * <a href="https://betatesting.com/beta-testing" target="_blank" rel="noopener noreferrer"><strong>Beta Testing</strong></a>
 * <a href="https://www.builtinchicago.org/send-us-tip" target="_blank" rel="noopener noreferrer"><strong>BuiltInChicago</strong></a>
 * <a href="https://www.capterra.com/vendors/sign-up" target="_blank" rel="noopener noreferrer"><strong>Capterra</strong></a>
+* <a href="https://codetrendy.com/" target="_blank" rel="noopener noreferrer"><strong>CodeTrendy</strong></a> - Diretório onde criadores publicam e descobrem novas startups, ferramentas para desenvolvedores e produtos online.
 * <a href="https://www.collaborizm.com" target="_blank" rel="noopener noreferrer"><strong>Collaborizm</strong></a>
 * <a href="https://vendor.crozdesk.com/user/signup" target="_blank" rel="noopener noreferrer"><strong>CrozDesk</strong></a>
 * <a href="https://www.crunchbase.com/#/home/index" target="_blank" rel="noopener noreferrer"><strong>Crunch Base</strong></a>
